@@ -28,7 +28,7 @@ gsettings reset org.gnome.desktop.interface cursor-theme
 
 ## You may also like
 
-These are GNOME extensions (small add-ons) made by other people. Both list GNOME 50 as supported.
+This is a GNOME extension (a small add-on) by [michaelknap](https://github.com/michaelknap).
 
 ### Cursor Ink
 
