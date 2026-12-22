@@ -1,0 +1,3 @@
+Based on Phinger Cursors by phisch, https://github.com/phisch/phinger-cursors
+Modified: light variant recolored pink (#FF47A3).
+Licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
